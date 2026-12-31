@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Thu Dec 31 06:32:14 2026 as: /usr/lib/nmap/nmap --privileged -p- --min-rate 2000 -T4 -Pn -oN scans/allports.txt 10.129.252.200
+Nmap scan report for 10.129.252.200
+Host is up (0.24s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT   STATE SERVICE
+21/tcp open  ftp
+22/tcp open  ssh
+80/tcp open  http
+
+# Nmap done at Thu Dec 31 06:32:59 2026 -- 1 IP address (1 host up) scanned in 44.94 seconds
